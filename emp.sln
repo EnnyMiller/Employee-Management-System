@@ -2,7 +2,17 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp", "emp.csproj", "{C856A505-32C2-2423-FDE4-734A5CA14B36}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp.Domain", "src\emp.Domain\emp.Domain.csproj", "{19474E22-69E7-4118-93ED-4100299BDCCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp.Application", "src\emp.Application\emp.Application.csproj", "{4A6376A4-BA93-44ED-A709-9A5074E9D8FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp.Infrastructure", "src\emp.Infrastructure\emp.Infrastructure.csproj", "{B8BFF7F8-EC45-47D6-9541-050C9751CE3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp.Api", "src\emp.Api\emp.Api.csproj", "{D9F87307-4062-45AA-BF4C-1A2769D24C94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "emp.Web", "src\emp.Web\emp.Web.csproj", "{3856BF30-5C64-C543-1403-42E451F0F019}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,13 +20,36 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{C856A505-32C2-2423-FDE4-734A5CA14B36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{C856A505-32C2-2423-FDE4-734A5CA14B36}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{C856A505-32C2-2423-FDE4-734A5CA14B36}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{C856A505-32C2-2423-FDE4-734A5CA14B36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19474E22-69E7-4118-93ED-4100299BDCCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19474E22-69E7-4118-93ED-4100299BDCCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19474E22-69E7-4118-93ED-4100299BDCCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19474E22-69E7-4118-93ED-4100299BDCCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A6376A4-BA93-44ED-A709-9A5074E9D8FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A6376A4-BA93-44ED-A709-9A5074E9D8FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A6376A4-BA93-44ED-A709-9A5074E9D8FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A6376A4-BA93-44ED-A709-9A5074E9D8FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8BFF7F8-EC45-47D6-9541-050C9751CE3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8BFF7F8-EC45-47D6-9541-050C9751CE3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8BFF7F8-EC45-47D6-9541-050C9751CE3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8BFF7F8-EC45-47D6-9541-050C9751CE3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9F87307-4062-45AA-BF4C-1A2769D24C94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9F87307-4062-45AA-BF4C-1A2769D24C94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9F87307-4062-45AA-BF4C-1A2769D24C94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9F87307-4062-45AA-BF4C-1A2769D24C94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3856BF30-5C64-C543-1403-42E451F0F019}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3856BF30-5C64-C543-1403-42E451F0F019}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3856BF30-5C64-C543-1403-42E451F0F019}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3856BF30-5C64-C543-1403-42E451F0F019}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{19474E22-69E7-4118-93ED-4100299BDCCE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{4A6376A4-BA93-44ED-A709-9A5074E9D8FF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B8BFF7F8-EC45-47D6-9541-050C9751CE3E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D9F87307-4062-45AA-BF4C-1A2769D24C94} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3856BF30-5C64-C543-1403-42E451F0F019} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {42A4777B-079D-4D8F-B6A9-57D30BCD2B7A}
